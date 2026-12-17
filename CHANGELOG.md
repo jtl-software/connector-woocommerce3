@@ -3,6 +3,7 @@
 This is the changelog of our "JTL WooCommerce Connector".
 
 ## Unreleased
+- CVE-2026-149603 - update symfony/http-foundation to 7.4.27: a crafted multipart request could make FileBag create an UploadedFile with a server path chosen by the client
 
 ## 2.5.0 _2026-11-05_
 - CO-3683 - update to jtl/connector 6.0.1, which authenticates RPC calls before the requested method is resolved and requires an authenticated session for every method except connector.auth; bundled libraries updated to PHP-DI 7, Monolog 3, psr/log 3, Symfony 7.4 and Doctrine DBAL 4 (custom extensions that use @Inject annotations must switch to #[Inject] attributes)
