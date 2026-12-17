@@ -55,6 +55,7 @@ jobs:
             .gitignore
             .gitkeep
             CLAUDE.md
+            AGENTS.md
             Db.php
           exclude-directories: |
             .github
