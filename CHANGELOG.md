@@ -3,6 +3,8 @@
 This is the changelog of our "JTL WooCommerce Connector".
 
 ## Unreleased
+
+## 2.5.1 _2026-12-17_
 - CVE-2026-149603 - update symfony/http-foundation to 7.4.27: a crafted multipart request could make FileBag create an UploadedFile with a server path chosen by the client
 
 ## 2.5.0 _2026-11-05_

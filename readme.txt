@@ -6,7 +6,7 @@ Tested up to: 7.2
 Requires PHP: 8.4
 WC requires at least: 3.4.7
 WC tested up to: 10.8.1
-Stable tag: 2.5.0
+Stable tag: 2.5.1
 License: GPLv3
 License URI: http://www.gnu.org/licenses/lgpl-3.0.html
 
@@ -202,6 +202,10 @@ This section describes how to install the plugin and get it working.
 7. The JTL-Connector for WooCommerce (>=1.7.0) settings panel.
 
 == Changelog ==
+
+= 2.5.1 =
+* Security: Updated the bundled Symfony HttpFoundation library to 7.4.27 to fix a vulnerability in the handling of uploaded files (CVE-2026-149603)
+* Update: Tested up to WordPress 7.2
 
 = 2.5.0 =
 * Security: Updated the JTL-Connector core to 6.0.1; requests are authenticated before the requested method is resolved and every method except the authentication itself requires an authenticated session
